@@ -20,3 +20,6 @@ A segunda é o nome do arquivo para a capa do capítulo. Tem que estar entre asp
 Se o nome do arquivo for *foto.jpg*, essa linha deve ser: “images/foto.jpg”. (depois vamos ver como fazer o upload das imagens)  
 <img src="http://imgur.com/x0CHE3H.png" width="800">
 
+Se não tiver imagem para a capa do capítulo, podemos colocar: **“images/blank.jpg”**  
+<img src="http://imgur.com/43SLxEg.png" width="800">
+
