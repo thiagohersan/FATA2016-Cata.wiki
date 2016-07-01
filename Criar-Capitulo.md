@@ -23,3 +23,13 @@ Se o nome do arquivo for *foto.jpg*, essa linha deve ser: “images/foto.jpg”.
 Se não tiver imagem para a capa do capítulo, podemos colocar: **“images/blank.jpg”**  
 <img src="http://imgur.com/43SLxEg.png" width="800">
 
+O resto do arquivo é o texto pro capítulo. (Da para usar html aqui)  
+<img src="http://imgur.com/kHXqZBw.png" width="800">
+
+Quando estiver pronto, dá um scroll pra baixo até chegar nessa parte. Nesse primeiro espaço podemos colocar uma mensagem sobre as modificações que fizemos (tipo, novo projeto, nova foto, correção de erros ortográficos, etc). Ou deixar em branco.  
+<img src="http://imgur.com/RppqcjG.png" width="800">
+
+Finalmente, clicar aqui no ```Commit new file```. Uhu !!  
+<img src="http://imgur.com/y3ldzFS.png" width="800">
+
+Olhando o [arquivo gerado](http://atibaia.flab.space/FAT-Atibaia-2016.pdf), o texto deve estar lá, mas faltam as fotos.  
