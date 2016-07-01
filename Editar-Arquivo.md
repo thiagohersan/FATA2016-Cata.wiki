@@ -6,7 +6,7 @@ Clicar no botão de ```Edit this file```.
 <img src="http://imgur.com/jcGMPjJ.png" width="800">
   
   
-Editar o arquivo. Aqui estou colocando uma imagem no meio do texto. Meu arquivo chama laser01.jpg, então coloquei: *“images/laser01.jpg”*. 
+Editar o arquivo. Aqui estou colocando uma imagem no meio do texto. Meu arquivo chama post.jpg, então coloquei: *“images/post.jpg”*. 
 <img src="http://imgur.com/cx8Y9g2.png" width="800">
   
   
